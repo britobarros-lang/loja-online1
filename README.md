@@ -4,4 +4,3 @@ carrinho de compras
 mouse 
 teclado 
 notebook
-dasda
